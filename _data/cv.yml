@@ -1,12 +1,12 @@
 cv:
   name: Wang Cheng
-  label: Postdoctoral Researcher
-  email: chwang@mori.m.is.nagoya-u.ac.jp
-  location: Nagoya, Japan
+  label: Lecturer
+  email: chwang@asu.ac.jp
+  location: Okazaki, Japan
   image: ""
 
   summary: >
-    I am a Postdoctoral Researcher at Nagoya University.
+    I am a Lecturer at Faculty of Design and Architecture, Aichi Sangyo University. 
     My research focuses on medical and biomedical image analysis,
     computer vision, deep learning, and vision-language models.
     My research interests include computer-assisted intervention,
